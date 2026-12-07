@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "version": "2026.12.07",
+  "minAppVersion": "1.0.0",
+  "generatedAt": "2026-12-07T15:34:17.483051Z",
+  "contentHash": "e150e77871319049cbb2d1c8a5b82b6a5ae1635dd77e6d0ede2a328e28594d0e",
+  "cardCount": 32575,
+  "files": {
+    "cards": {
+      "path": "data/2026.12.07/cards.json.gz",
+      "size": 2551642,
+      "sha256": "899886478ae912ef848f21dae9c8afc5c59f5aaa0f0556f757a6ee261012470a"
+    },
+    "sets": {
+      "path": "data/2026.12.07/sets.json",
+      "size": 14085,
+      "sha256": "6a52849fe322bbe3bd9044c2bd9226b3edf653df262b7a0e38c763ed2ac7895e"
+    },
+    "daily": {
+      "path": "data/2026.12.07/daily.json",
+      "size": 184374,
+      "sha256": "2ac14acd5148e509e53803a9568ee0b66e7a0a128b03f2d47ab168816ec8fe9a"
+    }
+  },
+  "setIcons": "sets/"
+}
